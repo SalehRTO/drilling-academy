@@ -1,40 +1,10 @@
-DRILLING ACADEMY 1.2 — PHONE INSTALLATION AND UPDATES
-====================================================
+DRILLING ACADEMY V2.0 — UPDATE YOUR EXISTING GITHUB PAGES APP
 
-First installation (one-time setup)
-1. Create a GitHub account if you do not have one. On github.com, create a new
-   public repository named drilling-academy. GitHub Pages public hosting makes
-   the app files visible to anyone who has the link. Do not use public hosting
-   if you need exclusive private access. Never upload original textbooks,
-   company files, rig exports, or your progress backup.
-2. Extract this ZIP. Upload index.html, sw.js, manifest.webmanifest,
-   icon-192.png, icon-512.png, and .nojekyll to the repository root (not a folder).
-   Commit the upload. If .nojekyll is hidden on Windows, create/upload it if needed.
-3. Open repository Settings > Pages. Under Build and deployment, choose Deploy
-   from a branch, select main and /(root), then Save. Follow the URL GitHub shows
-   after deployment succeeds. Use the same HTTPS URL for every future release.
-4. Open that URL on your phone while connected. Wait for the app's offline-cache
-   ready status on Overview. On iPhone use Safari Share > Add to Home Screen
-   (choose Open as Web App if offered); on Android use Chrome menu > Install app
-   or Add to Home screen. Launch the home-screen icon. Test by enabling airplane
-   mode, closing/reopening the app, and opening a lesson and an RTO scenario.
-5. If you want the existing desktop progress, export JSON from V1.1 and import it
-   using Progress & backup on the installed phone app. PC and phone progress are
-   independent. Keep your own backups; browser storage can be cleared/evicted.
+1. In your currently installed Academy, open Progress & backup, then Export JSON. Keep it on your phone/computer. Repeat on each device if needed; local progress does not sync.
+2. Extract this ZIP on your computer. Open the existing drilling-academy GitHub repository and upload the six runtime files at repository root (not inside a new subfolder): index.html, sw.js, manifest.webmanifest, icon-192.png, icon-512.png, .nojekyll. DEPLOYMENT.txt is optional. Keep README if you like. Replace the prior runtime files and commit. On Windows ensure hidden .nojekyll is present if it already exists; don't delete it.
+3. Keep the same existing GitHub Pages URL and branch. Do not create another repository or change the PWA address.
+4. Once GitHub Pages shows a successful deployment, open the Academy on the phone while online. Use Overview > Check for update. When the update banner appears, choose Update now after finishing/abandoning any quiz. Reopen the existing installed app. Check that the header says V2.0 and the overview shows 44 lessons. If the banner does not appear, close/reopen online and check again; do not clear site data unless you have a backup.
+5. Verify prior progress and preferences. If missing, use Progress & backup > Import JSON. Older chapter final marks are historical until the expanded exam is attempted. Test offline reopening on your device after it has loaded successfully online.
+6. No private sensor CSVs, answer keys, Halliburton documents, books or downloaded SPE papers belong in your public repo. The hosted bundle contains only original educational code/content and synthetic plots. Keep your progress backup private too.
 
-Publishing future releases (maintainer / owner)
-1. Keep the repository and app URL unchanged. Export a backup before updating.
-2. Replace the hosted files with the contents of the new hosting ZIP together.
-   The new release must change the service worker CACHE and app VERSION.
-3. Commit, and verify GitHub Pages reports a successful deployment. Reopen the
-   app online; use Overview > Check for update if needed. The service worker
-   downloads the new application shell into a separate cache before it activates.
-4. When the update banner appears, choose Update now. It reloads the new version.
-   Do not update mid-assessment (unfinished exam answers are not persisted).
-5. Check version and progress. If an issue occurs, retain your backup, and publish
-   a corrected version with a fresh cache identifier. No reinstall normally needed.
-
-Important: V1.2's actual PWA installation/update on phone is not yet verified.
-The development environment blocks direct browser navigation to local server addresses.
-If offline status is not ready, do not rely on offline access. Exact GitHub UI/menu
-labels may vary; this is the conventional branch deployment workflow.
+Standalone desktop: open Drilling_Academy_V2_0.html in a browser, not the hosting ZIP. Import a backup if local-file storage doesn't carry over. For phone deployment use this ZIP. Service-worker cache ID advanced to 2.0.0; installed app upgrade/offline behavior must be verified on real devices, as localhost navigation was blocked in the development test environment.
